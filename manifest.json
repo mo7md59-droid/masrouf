@@ -1,0 +1,21 @@
+{
+  "name": "مصروفي — متابعة رسائل البنك",
+  "short_name": "مصروفي",
+  "description": "متابعة الحركات المالية من رسائل البنك، التصنيف التلقائي (بقالة، بنزين، سكن، تطبيق)، وتقرير أسبوعي كل يوم سبت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1120",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
